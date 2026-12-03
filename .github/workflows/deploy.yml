@@ -5,7 +5,7 @@ on:
 
 jobs:
   deploy:
-    uses: ghostbyte-dev/workflows/.github/workflows/deploy-nextjs.yml@main
+    uses: ghostbyte-dev/workflows/.github/workflows/nextjs-deploy.yml@main
     with:
       app_name: socialfolio-frontend
       public_env: ${{ vars.PUBLIC_ENV }}
