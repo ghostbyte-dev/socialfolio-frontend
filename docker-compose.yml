@@ -1,7 +1,7 @@
 services:
   socialfolio-frontend:
-    build: .
-    container_name: socialfolio-frontend
+    build: ${IMAGE}
+    container_name: ${APP_NAME}
     restart: unless-stopped
     env_file: .env
     networks:
