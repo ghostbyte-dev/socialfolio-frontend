@@ -25,6 +25,5 @@ const nextConfig: NextConfig = {
 };
 
 export default withPlausibleProxy({
-  customDomain: "https://plausible.ghostbyte.dev",
-  scriptName: "script.hash.outbound-links",
+  src: "https://plausible.ghostbyte.dev/js/pa-SLHG-f_fi78-wcRADEwa7.js",
 })(nextConfig);

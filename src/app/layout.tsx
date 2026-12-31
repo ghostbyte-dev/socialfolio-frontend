@@ -42,12 +42,7 @@ export default function RootLayout({
       <body
         className={`${textFont.className} ${headingFont.variable} antialiased bg-surface min-h-screen`}
       >
-        <PlausibleProvider
-          domain="socialfolio.me"
-          selfHosted
-          trackOutboundLinks
-          hash
-        >
+        <PlausibleProvider>
           <ThemeProvider>
             <SpeedInsights />
             <Toaster />
