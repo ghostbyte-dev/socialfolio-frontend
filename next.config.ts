@@ -3,6 +3,11 @@ import { withPlausibleProxy } from "next-plausible";
 
 const nextConfig: NextConfig = {
   output: "standalone",
+  // Stop `next dev` from generating AGENTS.md
+  agentRules: false,
+  experimental: {
+    agentUpgrade: false,
+  },
   images: {
     unoptimized: true,
   },
